@@ -24,18 +24,18 @@ A full-stack financial expense tracking web application.
 - **Frontend:** Angular 17, ApexCharts, SCSS, Angular Material
 - **Features:** Multi-account tracking, loan/borrow people ledger, automated version-controlled DB migrations with Flyway, interactive financial trend analytics, and Docker containerization.
 
-### 🛡️ [LifeOS — Task & Note Management System](https://github.com/your-username/LifeOS)
+### 🛡️ [LifeOS — Task & Note Management System](https://github.com/ishashirsath/LifeOS)
 A modular personal productivity and task management infrastructure application.
 - **Backend:** Java 17, Spring Boot 3.2, Spring Security, PostgreSQL
 - **Frontend:** Angular 14, Custom CSS Design System
 - **Features:** Clean layered architecture, stateless REST APIs, JWT authentication, and single-command deployment via Docker Compose.
 
-### 💧 [Water Leakage Detection System](https://github.com/your-username/Water-Leakage-Detection)
+### 💧 [Water Leakage Detection System]
 Real-time embedded monitoring system for immediate leak detection.
 - **Tech:** Arduino Uno, Water Sensors, Buzzer, LED alerts
 - **Features:** Sub-second alert system with 98% detection accuracy.
 
-### 📰 [Fake News Detection System](https://github.com/your-username/Fake-News-Detection)
+### 📰 [Fake News Detection System]
 Machine learning classification model for news text authenticity verification.
 - **Tech:** Python, Scikit-Learn, NLP, Jupyter Notebook
 - **Features:** Achieved 92% classification accuracy on test datasets.

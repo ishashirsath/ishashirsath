@@ -5,13 +5,13 @@
 **Electronics & Telecommunication Engineering Undergraduate · Pune, India**
 
 <a href="https://github.com/ishashirsath">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=3200&pause=1200&color=E5C07B&center=true&vCenter=true&width=640&lines=Python+Web+Systems+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+SQLite;Frontend+Interfaces+%E2%80%A2+JavaScript+%E2%80%A2+HTML5+%E2%80%A2+CSS3;Applied+AI%2C+Security+Analytics+%26+Embedded+Systems" alt="Animated Role Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=3200&pause=1200&color=93C5FD&center=true&vCenter=true&width=640&lines=Python+Web+Systems+%E2%80%A2+FastAPI+%E2%80%A2+Flask+%E2%80%A2+SQLite;Frontend+Interfaces+%E2%80%A2+JavaScript+%E2%80%A2+HTML5+%E2%80%A2+CSS3;Applied+AI%2C+Security+Analytics+%26+Embedded+Systems" alt="Animated Role Banner" />
 </a>
 
 <p align="center">
-  <a href="mailto:ishashirsath955@gmail.com"><img src="https://img.shields.io/badge/ishashirsath955%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=E5C07B" alt="Email" /></a>
-  <a href="#certifications"><img src="https://img.shields.io/badge/NPTEL_Java-92%2F100-18181B?style=flat-square&logo=openjdk&logoColor=E5C07B" alt="NPTEL Java 92/100" /></a>
-  <a href="https://github.com/ishashirsath"><img src="https://img.shields.io/badge/Pune%2C_India-18181B?style=flat-square&logo=googlemaps&logoColor=E5C07B" alt="Pune, India" /></a>
+  <a href="mailto:ishashirsath955@gmail.com"><img src="https://img.shields.io/badge/ishashirsath955%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=93C5FD" alt="Email" /></a>
+  <a href="#certifications"><img src="https://img.shields.io/badge/NPTEL_Java-92%2F100-18181B?style=flat-square&logo=openjdk&logoColor=93C5FD" alt="NPTEL Java 92/100" /></a>
+  <a href="https://github.com/ishashirsath"><img src="https://img.shields.io/badge/Pune%2C_India-18181B?style=flat-square&logo=googlemaps&logoColor=93C5FD" alt="Pune, India" /></a>
 </p>
 
 </div>
@@ -71,10 +71,10 @@
   <table>
     <tr>
       <td>
-        <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishashirsath&exclude_repo=Dailyspend,Lifeos&layout=compact&hide_border=true&bg_color=0D1117&title_color=E5C07B&text_color=CBD5E1" alt="Most Used Languages" />
+        <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishashirsath&exclude_repo=Dailyspend,Lifeos&layout=compact&hide_border=true&bg_color=0D1117&title_color=93C5FD&text_color=DBEAFE" alt="Most Used Languages" />
       </td>
       <td>
-        <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ishashirsath&hide_border=true&background=0D1117&stroke=27272A&ring=E5C07B&fire=E5C07B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=E5C07B&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak" />
+        <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ishashirsath&hide_border=true&background=0D1117&stroke=1E293B&ring=93C5FD&fire=93C5FD&currStreakNum=EFF6FF&sideNums=EFF6FF&currStreakLabel=93C5FD&sideLabels=DBEAFE&dates=BFDBFE" alt="GitHub Streak" />
       </td>
     </tr>
   </table>
@@ -84,6 +84,6 @@
 
 <div align="center">
   <a href="https://github.com/ishashirsath">
-    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&pause=2400&color=94A3B8&center=true&vCenter=true&width=360&lines=Isha+Shirsath+%E2%80%A2+Pune%2C+India" alt="Isha Shirsath — Pune, India" />
+    <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=14&pause=2400&color=93C5FD&center=true&vCenter=true&width=360&lines=Isha+Shirsath+%E2%80%A2+Pune%2C+India" alt="Isha Shirsath — Pune, India" />
   </a>
 </div>
